@@ -1,3 +1,14 @@
+'''sudo apt update
+sudo apt install -y libopenblas0'''
+
+
+
+
+
+
+
+
+
 # Analysis of BMI160 Sensor Data
 
 ![alt](https://github.com/dainkim00/myproject-UNLV-/blob/main/bmi160_fusion_20260114_150311_analysis.png)
