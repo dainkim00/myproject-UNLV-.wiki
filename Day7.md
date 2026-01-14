@@ -1,4 +1,7 @@
 # Analysis of BMI160 Sensor Data
+
+![alt](url)
+
 ## 1. Overall Motion Status Analysis
 The most prominent data points are found in the Motion Distribution pie chart and the Motion state time-series graph.
 
