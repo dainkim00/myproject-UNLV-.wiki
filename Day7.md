@@ -1,5 +1,7 @@
-```sudo apt update
-sudo apt install -y libopenblas0```
+```
+sudo apt update
+sudo apt install -y libopenblas0
+```
 
 
 
