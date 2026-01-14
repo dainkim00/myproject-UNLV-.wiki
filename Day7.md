@@ -20,9 +20,9 @@ The most prominent data points are found in the Motion Distribution pie chart an
 ## 3. Orientation and Attitude (Euler & Quaternion)
 * Euler Angles:
 
-* > Yaw (Purple): Significant directional changes occur, starting from 0° and reaching approximately 150°.
+> * Yaw (Purple): Significant directional changes occur, starting from 0° and reaching approximately 150°.
 
-* > Roll (Red) & Pitch (Green): These oscillate irregularly between -150° and +50°, showing constant changes in the sensor's tilt.
+> * Roll (Red) & Pitch (Green): These oscillate irregularly between -150° and +50°, showing constant changes in the sensor's tilt.
 
 * Quaternion:
 
