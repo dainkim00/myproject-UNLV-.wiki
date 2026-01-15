@@ -30,7 +30,7 @@ cd imu_logs/
 python bmi160_screen_fusion.py
 ```
 
-###Installing OpenBLAS on Linux: A library optimized for high-performance mathematical computing, including matrix and vector operations.
+### Installing OpenBLAS on Linux: A library optimized for high-performance mathematical computing, including matrix and vector operations.
 ```
 sudo apt update
 sudo apt install -y libopenblas0
