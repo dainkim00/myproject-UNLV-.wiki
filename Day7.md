@@ -1,4 +1,4 @@
-#Step-by-Step Instructions
+# Step-by-Step Instructions
 
 ### Check for your i2c connection
 ```
