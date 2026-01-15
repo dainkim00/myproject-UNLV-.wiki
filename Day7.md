@@ -1,4 +1,6 @@
-# Step-by-Step Instructions
+#IMU
+
+## Step-by-Step Instructions
 
 ### Check for your i2c connection
 ```
@@ -51,7 +53,7 @@ python analyzebmi160.py ~/imu_logs/bmi160_20260113_150737.csv
 deactivate
 ```
 
-# Analysis of BMI160 Sensor Data
+## Analysis of BMI160 Sensor Data
 
 ![alt](https://github.com/dainkim00/myproject-UNLV-/blob/main/bmi160_fusion_20260114_150311_analysis.png)
 
