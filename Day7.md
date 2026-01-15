@@ -92,54 +92,46 @@ The most prominent data points are found in the Motion Distribution pie chart an
 This data appears to be collected during a hands-on session using the RPI Zero W2. The patterns suggest the sensor was being held and moved through rapid, intentional gestures or vigorous rotations. A particularly sharp shift in Yaw around the 30-second mark points to a major change in orientation at that specific moment.
 
 
-# Microphone
-```
-sudo apt install vim
-```
-```
-sudo vim /boot/firmware/config.txt
-```
-### This is how the /boot/firmware/config.txt should look
+
+# Audio Acquisition and Analysis
+This report documents the practical implementation of audio data collection and signal processing using the Raspberry Pi Zero W2 and M5Core2, as part of the Day 7 Hands-On session.
+
+## 1. Project Objective
+The primary goal was to interface microphone hardware with an embedded Linux environment, capture real-time audio signals, and perform frequency-domain analysis. This serves as the foundational step for feature extraction in Embedded Machine Learning.
+
+## 2. System Configuration & Setup
+### 2.1 Hardware Interface
+The Raspberry Pi configuration was updated via /boot/firmware/config.txt to enable the necessary I2S and I2C protocols for the audio HAT. The onboard default audio was disabled to prevent driver conflicts.
 
 ```
-# Uncomment some or all of these to enable the optional hardware interfaces
 dtparam=i2c_arm=on
 dtparam=i2s=on
 dtparam=spi=on
-
-# Enable audio (loads snd_bcm2835)
 dtparam=audio=off
 dtoverlay=googlevoicehat-soundcard
 ```
-### Create a new virtual environment
-```
-python3 -m venv ~/audio_proj
-source ~/audio_proj/bin/activate
-```
 
-### Install dependency 
-```
-pip install --upgrade pip setuptools wheel
-pip install numpy
-pip install sshkeyboard==2.3.1
-pip install scipy
-pip install --no-cache-dir --force-reinstall pyaudio==0.2.14
-pip install matplotlib --prefer-binary
-```
+### 2.2 Software Environment
+A dedicated Python virtual environment was utilized to manage dependencies for audio processing and visualization.
 
-### Install System Dependencies
-```
-sudo apt install git 
-sudo apt install htop -y
-sudo ldconfig 
-```
-### Check library install
-```
-python -c "import pyaudio; print(pyaudio.__version__)"
-chmod +x record.py
-python record.py
-python analyze_audio.py rec_key_1768431585_lp.wav
-deactivate
-ctrl+c
-python visualize_audio.py rec_key_1768431585_lp.wav
-```
+* Key Libraries: pyaudio (for I/O), scipy (for signal processing), and matplotlib (for visualization).
+
+* Environment: Python 3.x on Raspberry Pi OS.
+
+## 3. Implementation Results
+### 3.1 Audio Recording
+Using the record.py script, audio was sampled and saved in .wav format. The process involved testing the sensitivity and gain of the microphones integrated into the RPi Zero W2 and M5Core2.
+
+### 3.2 Signal Analysis
+The captured audio was analyzed through the following visualizations:
+
+* Waveform Analysis: The time-domain plot displays the amplitude of the recorded signal over a 5-second duration. This helps in identifying signal clipping or background noise levels.
+
+* Spectrogram Generation: The frequency-domain analysis shows the intensity of frequencies up to 20kHz. As seen in the results, the dominant energy is concentrated in the lower frequency bands, which is characteristic of human speech or ambient environmental sounds.
+
+## 4. Key Findings & Conclusion
+* Hardware Integration: The I2S interface was successfully established, allowing the RPi Zero W2 to function as a digital audio recorder.
+
+* Feature Extraction Readiness: By generating the spectrogram, we have verified that the raw data is clean and ready for MFCC (Mel-frequency cepstral coefficients) extraction. MFCCs will serve as the primary features for training subsequent neural network models.
+
+* X11 Forwarding: To view the plots directly from the headless Raspberry Pi, X11 forwarding was utilized as an alternative to the plt.show() command.
