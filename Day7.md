@@ -2,21 +2,21 @@
 
 ## Step-by-Step Instructions
 
-### Check for your i2c connection
+Check for your i2c connection
 ```
 sudo i2cdetect -y 1
 ```
-### Create a storage directory for im logs
+Create a storage directory for im logs
 ```
 mkdir -p imu_logs
 cd ..
 ```
-### Create a virtual environment
+Create a virtual environment
 ```
 python3 -m venv ~/imu_env
 source ~/imu_env/bin/activate
 ```
-### Update libraries
+Update libraries
 ```
 pip install --upgrade pip
 pip install smbus2 BMI160-i2c
@@ -25,30 +25,30 @@ pip install pandas
 pip install matplotlib --prefer-binary
 ```
 
-### Data Collection
+Data Collection
 Place your codes in the imu_logs directory
 ```
 cd imu_logs/
 python bmi160_screen_fusion.py
 ```
 
-### Installing OpenBLAS on Linux: A library optimized for high-performance mathematical computing, including matrix and vector operations.
+Installing OpenBLAS on Linux: A library optimized for high-performance mathematical computing, including matrix and vector operations.
 ```
 sudo apt update
 sudo apt install -y libopenblas0
 ```
 
-### Record the data
+Record the data
 - Press Enter for recording the data
 - Press Enter again to stop recording
 - Type q to quit data collection
 
-### Perform data analysis
+Perform data analysis
 ```
 python analyzebmi160.py ~/imu_logs/bmi160_20260113_150737.csv
 ```
 
-### close the virtual environment
+close the virtual environment
 ```
 deactivate
 ```
@@ -93,11 +93,16 @@ This data appears to be collected during a hands-on session using the RPI Zero W
 
 
 
+
+
+
 # Audio Acquisition and Analysis
 This report documents the practical implementation of audio data collection and signal processing using the Raspberry Pi Zero W2 and M5Core2, as part of the Day 7 Hands-On session.
 
 ## 1. Project Objective
 The primary goal was to interface microphone hardware with an embedded Linux environment, capture real-time audio signals, and perform frequency-domain analysis. This serves as the foundational step for feature extraction in Embedded Machine Learning.
+
+
 
 ## 2. System Configuration & Setup
 ### 2.1 Hardware Interface
@@ -118,6 +123,8 @@ A dedicated Python virtual environment was utilized to manage dependencies for a
 
 * Environment: Python 3.x on Raspberry Pi OS.
 
+
+
 ## 3. Implementation Results
 ### 3.1 Audio Recording
 Using the record.py script, audio was sampled and saved in .wav format. The process involved testing the sensitivity and gain of the microphones integrated into the RPi Zero W2 and M5Core2.
@@ -128,6 +135,8 @@ The captured audio was analyzed through the following visualizations:
 * Waveform Analysis: The time-domain plot displays the amplitude of the recorded signal over a 5-second duration. This helps in identifying signal clipping or background noise levels.
 
 * Spectrogram Generation: The frequency-domain analysis shows the intensity of frequencies up to 20kHz. As seen in the results, the dominant energy is concentrated in the lower frequency bands, which is characteristic of human speech or ambient environmental sounds.
+
+
 
 ## 4. Key Findings & Conclusion
 * Hardware Integration: The I2S interface was successfully established, allowing the RPi Zero W2 to function as a digital audio recorder.
