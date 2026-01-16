@@ -99,6 +99,9 @@ This data appears to be collected during a hands-on session using the RPI Zero W
 # Audio Acquisition and Analysis
 This report documents the practical implementation of audio data collection and signal processing using the Raspberry Pi Zero W2 and M5Core2, as part of the Day 7 Hands-On session.
 
+<img width="2000" height="1200" alt="image" src="https://github.com/user-attachments/assets/8c047169-d354-4f15-bc8d-7745f6c90cde" />
+
+
 ## 1. Project Objective
 The primary goal was to interface microphone hardware with an embedded Linux environment, capture real-time audio signals, and perform frequency-domain analysis. This serves as the foundational step for feature extraction in Embedded Machine Learning.
 
