@@ -1,3 +1,33 @@
+<html>
+<body>
+<!--StartFragment--><h1><strong>Motion Classification Based on IMU Sensor Data</strong></h1>
+<h2><strong>1. Project Overview and Data Description</strong></h2>
+<p>The objective of this project is to identify the optimal machine learning model for classifying five distinct physical actions (Pendulum, Side-to-side, Up&amp;down, Circle, Square). The dataset consists of 45-dimensional features extracted from IMU sensor data, including accelerometer and gyroscope readings.</p>
+<h2><strong>2. Model Performance Comparison</strong></h2>
+<p>The following table summarizes the performance of each model based on the test dataset after hyperparameter optimization.</p>
+
+Model | Best Hyperparameters | Accuracy | Key Findings
+-- | -- | -- | --
+Decision Tree | max_depth=4 | ~89.8% | Significant overfitting occurred beyond depth 4.
+Random Forest | n_estimators=200, depth=8 | ~96.7% | Effectively overcame the limitations of a single tree via ensemble learning.
+MLP (Basic) | hidden_layer=(64, 32) | ~98.3% | Excellent at learning non-linear data patterns.
+SVM (RBF) | C=100, gamma=0.01 | 100.0% | Formed the most optimal decision boundary through grid search.
+MLP2 / MLP-BP | hidden_layer=(64, 32) | 100.0% | Achieved perfect scores across all evaluation metrics.
+
+
+<h2><strong>3. Key Analytical Insights</strong></h2>
+<p>• <strong>Overfitting Management</strong>
+In the Decision Tree experiments, a classic overfitting pattern was observed: while the training loss continued to decrease toward zero, the validation loss spiked sharply after a certain depth. To ensure generalization, the model was pruned by setting a <code>max_depth=4</code>.
+• <strong>Feature Importance Analysis</strong>
+According to the Random Forest analysis, the most influential features for motion classification were <code>pitch_max</code>, <code>ax_max</code>, and <code>ax_mean</code>. This indicates that the maximum range of acceleration is a critical factor in distinguishing different types of movement.
+• <strong>Classification Challenges</strong>
+Models with lower performance often struggled to distinguish between the <code>Circle</code> and <code>Square</code> motions. This is due to the inherent similarity in sensor patterns for these two actions. High-dimensional mapping models like <strong>SVM</strong> and deep neural networks (<strong>MLP</strong>) were required to achieve perfect separation.
+<strong>4. Conclusion</strong>
+The experimental results demonstrate that for complex time-series feature data like IMU readings, advanced models such as <strong>SVM (with RBF Kernel)</strong> and <strong>MLP</strong> significantly outperform simple rule-based models like Decision Trees. Specifically, the optimized SVM and MLP-BP models achieved <strong>100% accuracy</strong> on the test set, proving their reliability for real-world motion recognition applications.</p>
+<!-- notionvc: 95579fab-39d3-41f1-9412-ec2d2d235f59 --><!--EndFragment-->
+</body>
+</html>
+
 # MLPBP
 <img width="801" height="368" alt="image (4)" src="https://github.com/user-attachments/assets/2ee681d3-1b0f-402c-9286-82ac1b830aff" />
 <img width="640" height="480" alt="image (5)" src="https://github.com/user-attachments/assets/427a7593-480d-4bce-9ed6-853f6074bd3d" />
