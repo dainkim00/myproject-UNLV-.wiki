@@ -55,8 +55,7 @@ deactivate
 
 ## Analysis of BMI160 Sensor Data
 
-https://github.com/dainkim00/myproject-UNLV-/blob/main/bmi160_fusion_20260114_150311_analysis.png
-
+![alt](https://github.com/dainkim00/myproject-UNLV-/blob/main/bmi160_fusion_20260114_150311_analysis.png)
 ## 1. Overall Motion Status Analysis
 The most prominent data points are found in the Motion Distribution pie chart and the Motion state time-series graph.
 
