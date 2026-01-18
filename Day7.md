@@ -55,8 +55,6 @@ deactivate
 
 ## Analysis of BMI160 Sensor Data
 
-<img width="947" height="621" alt="KakaoTalk_20260115_233330062" src="https://github.com/user-attachments/assets/d067aeae-71d1-4c30-826f-23e014cca274" />
-
 
 ## 1. Overall Motion Status Analysis
 The most prominent data points are found in the Motion Distribution pie chart and the Motion state time-series graph.
@@ -100,7 +98,7 @@ This data appears to be collected during a hands-on session using the RPI Zero W
 # Audio Acquisition and Analysis
 This report documents the practical implementation of audio data collection and signal processing using the Raspberry Pi Zero W2 and M5Core2, as part of the Day 7 Hands-On session.
 
-<img width="2000" height="1200" alt="image" src="https://github.com/user-attachments/assets/8c047169-d354-4f15-bc8d-7745f6c90cde" />
+<img width="947" height="621" alt="KakaoTalk_20260115_233330062" src="https://github.com/user-attachments/assets/d067aeae-71d1-4c30-826f-23e014cca274" />
 
 
 ## 1. Project Objective
