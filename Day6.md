@@ -24,9 +24,10 @@ According to the Random Forest analysis, the most influential features for motio
 Models with lower performance often struggled to distinguish between the <code>Circle</code> and <code>Square</code> motions. This is due to the inherent similarity in sensor patterns for these two actions. High-dimensional mapping models like <strong>SVM</strong> and deep neural networks (<strong>MLP</strong>) were required to achieve perfect separation.
 <strong>
 
-<h2><strong>4. Conclusion</strong><h2>
-The experimental results demonstrate that for complex time-series feature data like IMU readings, advanced models such as <strong>SVM (with RBF Kernel)</strong> and <strong>MLP</strong> significantly outperform simple rule-based models like Decision Trees. Specifically, the optimized SVM and MLP-BP models achieved <strong>100% accuracy</strong> on the test set, proving their reliability for real-world motion recognition applications.</p>
-<!-- notionvc: 95579fab-39d3-41f1-9412-ec2d2d235f59 --><!--EndFragment-->
+## **4. Conclusion**
+
+The experimental results demonstrate that for complex time-series feature data like IMU readings, advanced models such as **SVM (with RBF Kernel)** and **MLP** significantly outperform simple rule-based models like Decision Trees. Specifically, the optimized SVM and MLP-BP models achieved **100% accuracy** on the test set, proving their reliability for real-world motion recognition applications.
+
 </body>
 </html>
 
